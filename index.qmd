@@ -15,6 +15,15 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "Reconciliation of structured time series forecasts with graphs"
+date: 2023-10-26
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "NUMBATs Seminar"
+  event-place: "Melbourne, Australia"
+  genre: "Seminar"
+slides-hub:
+  slug: numbats-graph-coherency
 ---
 
 ```{r}
